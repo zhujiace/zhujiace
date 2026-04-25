@@ -1,5 +1,13 @@
-## Hi there 👋
+## Hi I'm Jiace 👋
+- 🔭 I’m currently working on AI/CUDA
+- 📫 How to reach me: zhujiace@sjtu.edu.cn
 
+<a href="Jiace's GitHub stats">
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=zhujiace&count_private=true&show_icons=true&include_all_commits=true" />
+</a>
+<a href="Jiace's Top Langs">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zhujiace&layout=compact&hide=tex" />
+</a>
 <!--
 **zhujiace/zhujiace** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
